@@ -1,0 +1,1 @@
+Projeto completo da plataforma Taggme (frontend + backend)
